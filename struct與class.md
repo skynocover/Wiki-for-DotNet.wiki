@@ -1,4 +1,4 @@
-# 物件
+# struct與class
 
 > .net具有三種記憶體空間
 
